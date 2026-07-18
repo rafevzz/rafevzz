@@ -27,5 +27,5 @@
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rafevzz&show_icons=true&theme=radical" alt="rafevzz's GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rafevzz&theme=radical" alt="GitHub Streak" />
 </p>
