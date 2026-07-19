@@ -24,14 +24,14 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Apache_NetBeans-1B6AC6?style=for-the-badge&logo=apache&logoColor=white" alt="Apache NetBeans" />
 </p>
 
 ### 🚀 Top Projects
 * **[Jarvis - GenAI Automation Assistant](https://github.com/rafevzz)**: Engineered a local AI desktop assistant in Python integrating Google's Gemini API with multiprocessing for concurrent execution.
 * **[Inventory Management System](https://github.com/rafevzz)**: Developed a robust full-stack desktop application using Core Java (Swing GUI) and integrated a MySQL database for persistent data storage.
 
-### 📊 GitHub Stats
-[![Mohammad Rehan's GitHub stats](https://github-readme-stats.vercel.app/api?username=rafevzz&show_icons=true&theme=radium)](https://github.com/anuraghazra/github-readme-stats)
 
 ### 📫 Connect With Me
 <p align="left">
