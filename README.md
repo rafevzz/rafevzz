@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Mohammad Rehan! 👋</h1>
 
-<h3 align="center">Python Developer & AI Evaluator 🚀 | Building GenAI Automation Tools | CORE JAVA & DBMS </h3>
+<h3 align="center">Python Developer & AI Evaluator 🚀 | Building GenAI Automation Tools | Core Java & DBMS </h3>
 
 ---
 
@@ -25,7 +25,7 @@
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Apache_NetBeans-1B6AC6?style=for-the-badge&logo=apache&logoColor=white" alt="Apache NetBeans" />
+  <img src="https://img.shields.io/badge/Apache_NetBeans-1B6AC6?style=for-the-badge" alt="Apache NetBeans" />
 </p>
 
 ### 🚀 Top Projects
