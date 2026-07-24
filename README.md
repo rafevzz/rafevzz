@@ -8,8 +8,8 @@
 - 🎓 Recent BCA Graduate & Aspiring MCA Candidate.
 - 🤖 Passionate about building automation tools, prompt engineering, and debugging complex logical problems.
 - 💡 Actively working with **Google's Gemini API** to integrate local AI solutions.
-- ☕ Solid foundation in **Core Java & DBMS (MySQL/SQLite)**, with hands-on experience in building robust desktop applications.
-- 💻 Skilled in crafting interactive front-end interfaces using **HTML, CSS, and JavaScript** for seamless user experiences.
+- ☕ Solid foundation in **Core Java & DBMS (MySQL/SQLite)**, with hands on experience in building robust desktop applications.
+- 💻 Skilled in crafting interactive front end interfaces using **HTML, CSS, and JavaScript** for seamless user experiences.
 - 🧩 Highly analytical thinker, constantly honing my **Problem-Solving** skills to write clean, optimized, and efficient code.
 - 📫 How to reach me: **[qazir36@gmail.com](mailto:qazir36@gmail.com)**
 - 📄 Checkout my [LinkedIn](https://www.linkedin.com/in/rafevzz) for more professional details.
