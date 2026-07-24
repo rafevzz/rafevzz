@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Mohammad Rehan! 👋</h1>
+<h1 align="center">Hi there, I'm Mohammad Rehan 👋</h1>
 
 <h3 align="center">Python Developer & AI Evaluator 🚀 | Building GenAI Automation Tools | Core Java & DBMS </h3>
 
